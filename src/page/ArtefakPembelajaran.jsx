@@ -124,7 +124,7 @@ const ArtefakPembelajaran = () => {
       {Object.entries(rppData).map(([siklus, rpps]) => (
         <motion.div key={siklus} variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8">
           <h3 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-            <FileText size={24} className="text-green-600" />
+            <FileText size={24} className="text-red-600" />
             {siklus.replace('siklus', 'Siklus ')} ({rpps.length} RPP)
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -136,7 +136,7 @@ const ArtefakPembelajaran = () => {
                   href={rpp.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-green-600 text-sm mt-3 hover:text-green-800 transition-colors font-medium"
+                  className="inline-flex items-center gap-1 text-red-600 text-sm mt-3 hover:text-red-800 transition-colors font-medium"
                 >
                   Lihat RPP <ExternalLink size={14} />
                 </a>
@@ -164,7 +164,7 @@ const ArtefakPembelajaran = () => {
           <a
             href={item.link}
             target="_blank"
-            className="inline-flex items-center gap-1 text-green-600 mt-4 font-medium hover:text-green-800 transition-colors"
+            className="inline-flex items-center gap-1 text-red-600 mt-4 font-medium hover:text-red-800 transition-colors"
           >
             Buka Flipbook <ExternalLink size={14} />
           </a>
@@ -187,7 +187,7 @@ const ArtefakPembelajaran = () => {
             href={game.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-green-600 mt-4 font-medium hover:text-green-800 transition-colors"
+            className="inline-flex items-center gap-1 text-red-600 mt-4 font-medium hover:text-red-800 transition-colors"
           >
             Lihat di Scratch <ExternalLink size={14} />
           </a>
@@ -197,11 +197,11 @@ const ArtefakPembelajaran = () => {
   );
 
   return (
-    <div className="w-full min-h-screen bg-[#F0F7F0] relative overflow-hidden">
-      {/* Header Liquid Glass - Hijau */}
-      <section className="relative w-full bg-gradient-to-br from-[#059669] via-[#047857] to-[#065F46] text-white py-20 md:py-28 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-green-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
+    <div className="w-full min-h-screen bg-[#FFF5F5] relative overflow-hidden">
+      {/* Header Liquid Glass - Merah */}
+      <section className="relative w-full bg-gradient-to-br from-[#DC2626] via-[#B91C1C] to-[#991B1B] text-white py-20 md:py-28 overflow-hidden">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-rose-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
         <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px] z-0"></div>
         <div className="relative z-10 w-full px-6 md:px-12 lg:px-24 text-center">
           <motion.h1
@@ -223,7 +223,7 @@ const ArtefakPembelajaran = () => {
         </div>
         <div className="absolute bottom-0 left-0 right-0">
           <svg viewBox="0 0 1440 100" className="w-full h-auto">
-            <path fill="#F0F7F0" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
+            <path fill="#FFF5F5" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
           </svg>
         </div>
       </section>
@@ -237,7 +237,7 @@ const ArtefakPembelajaran = () => {
               onClick={() => setActiveTab(tab.id)}
               className={`flex items-center gap-2 px-5 py-3 rounded-t-2xl font-medium text-sm whitespace-nowrap transition-all ${
                 activeTab === tab.id
-                  ? 'bg-white text-green-600 shadow-sm border border-white/60 border-b-white font-semibold'
+                  ? 'bg-white text-red-600 shadow-sm border border-white/60 border-b-white font-semibold'
                   : 'text-gray-600 hover:text-gray-900 hover:bg-white/50'
               }`}
             >
@@ -271,7 +271,7 @@ const ArtefakPembelajaran = () => {
           className="mt-16"
         >
           <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 flex items-center justify-center gap-3">
-            <ClipboardCheck size={36} className="text-green-600" />
+            <ClipboardCheck size={36} className="text-red-600" />
             Analisis Artefak Pembelajaran
           </h2>
           <p className="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
@@ -328,16 +328,16 @@ const ArtefakPembelajaran = () => {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="glass-card glass-card-hover rounded-[2rem] p-6 md:p-8 border-l-4 border-green-400"
+              className="glass-card glass-card-hover rounded-[2rem] p-6 md:p-8 border-l-4 border-rose-400"
             >
               <div className="flex items-center gap-3 mb-4">
-                <TrendingUp size={28} className="text-green-500" />
+                <TrendingUp size={28} className="text-rose-500" />
                 <h3 className="text-xl font-bold text-gray-900">Faktor Keberhasilan</h3>
               </div>
               <ul className="space-y-3">
                 {analisisArtefak.faktorKeberhasilan.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2 text-gray-700">
-                    <span className="text-green-400 font-bold mt-1">•</span>
+                    <span className="text-rose-400 font-bold mt-1">•</span>
                     <span>{item}</span>
                   </li>
                 ))}

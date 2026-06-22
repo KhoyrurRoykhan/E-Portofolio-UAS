@@ -17,6 +17,8 @@ import {
   Quote,
   ChevronLeft,
   ChevronRightIcon,
+  Heart,
+  Lightbulb,
 } from 'lucide-react';
 
 // IMPOR FOTO DARI ASSETS
@@ -124,28 +126,42 @@ const Beranda = () => {
 
   const features = [
     {
-      icon: <UserCircle size={48} className="text-green-600" />,
+      icon: <UserCircle size={48} className="text-red-600" />,
       title: 'Profil Calon Guru',
       desc: 'Cerita singkat, latar belakang, dan motivasi saya mengikuti PPG untuk menjadi pendidik profesional.',
       link: '/profil',
     },
     {
-      icon: <BookOpen size={48} className="text-emerald-600" />,
+      icon: <BookOpen size={48} className="text-rose-600" />,
       title: 'Artefak PPL',
       desc: 'Kumpulan RPP, media ajar, video praktik mengajar, hasil kerja siswa, dan refleksi berbasis teori.',
       link: '/artefak',
     },
     {
-      icon: <ClipboardCheck size={48} className="text-teal-600" />,
+      icon: <ClipboardCheck size={48} className="text-red-500" />,
       title: 'Penilaian & Instrumen',
       desc: 'Rekap nilai dari Guru Pamong dan DPL pada setiap siklus PPL, lengkap dengan lampiran pendukung.',
       link: '/penilaian',
     },
     {
-      icon: <Target size={48} className="text-green-700" />,
+      icon: <Target size={48} className="text-rose-700" />,
       title: 'Model Guru Inspiratif',
       desc: 'Gambaran sosok guru profesional yang saya jadikan panutan, lengkap dengan kompetensi dan karakter.',
       link: '/model-guru',
+    },
+  ];
+
+  // Informasi tambahan untuk E-Portfolio 2
+  const eportfolioInfo = [
+    {
+      icon: <Lightbulb className="w-10 h-10 text-red-500" />,
+      title: 'Refleksi Akhir PPL',
+      desc: 'Analisis pembelajaran, tantangan & solusi, serta umpan balik konstruktif selama 3 siklus PPL Terbimbing.',
+    },
+    {
+      icon: <Heart className="w-10 h-10 text-rose-500" />,
+      title: 'Filosofi Mengajar',
+      desc: 'Prinsip, keyakinan, dan nilai yang mendasari praktik pengajaran sebagai calon guru profesional.',
     },
   ];
 
@@ -154,7 +170,7 @@ const Beranda = () => {
   const smp2Images = [smpn2_1, smpn2_2, smpn2_3];
 
   return (
-    <div className="w-full min-h-screen bg-[#F0F7F0] relative overflow-hidden">
+    <div className="w-full min-h-screen bg-[#FFF5F5] relative overflow-hidden">
       <style>{`
         @keyframes float {
           0%, 100% { transform: translateY(0px); }
@@ -186,10 +202,10 @@ const Beranda = () => {
         }
       `}</style>
 
-      {/* Hero Section - Hijau */}
-      <section className="relative w-full bg-gradient-to-br from-[#059669] via-[#047857] to-[#065F46] text-white py-24 md:py-32 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-green-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
+      {/* Hero Section - Merah */}
+      <section className="relative w-full bg-gradient-to-br from-[#DC2626] via-[#B91C1C] to-[#991B1B] text-white py-24 md:py-32 overflow-hidden">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-rose-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
         <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px] z-0"></div>
 
         <div className="relative z-10 w-full px-6 md:px-12 lg:px-24 flex flex-col md:flex-row items-center justify-between gap-12">
@@ -201,7 +217,7 @@ const Beranda = () => {
               className="hero-glass inline-flex items-center gap-2 mb-8 px-5 py-2.5 rounded-full text-sm md:text-base font-medium text-white"
             >
               <GraduationCap size={18} />
-              <span>Mahasiswa PPG Calon Guru</span>
+              <span>E-Portfolio 2 - Refleksi & Filosofi</span>
             </motion.div>
             <motion.h1
               initial={{ opacity: 0, y: -30 }}
@@ -209,9 +225,9 @@ const Beranda = () => {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 leading-tight tracking-tight"
             >
-              <span className="text-white">E-Portfolio</span>{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#A7F3D0] via-[#6EE7B7] to-[#34D399]">
-                PPL Terbimbing
+              <span className="text-white">E-Portfolio 2</span>{' '}
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#FCA5A5] via-[#F87171] to-[#EF4444]">
+                Refleksi & Filosofi
               </span>
             </motion.h1>
             <motion.p
@@ -220,7 +236,7 @@ const Beranda = () => {
               transition={{ delay: 0.5, duration: 0.7 }}
               className="text-lg md:text-xl text-white/90 max-w-xl font-light"
             >
-              Rekam jejak perjalanan saya sebagai calon guru profesional melalui refleksi, karya, dan praktik mengajar di sekolah.
+              Merumuskan prinsip dan nilai sebagai guru melalui refleksi akhir dari PPL Terbimbing.
             </motion.p>
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
@@ -250,14 +266,14 @@ const Beranda = () => {
                 alt="Calon Guru PPG"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/20 to-emerald-300/30"></div>
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/20 to-red-300/30"></div>
             </div>
           </motion.div>
         </div>
 
         <div className="absolute bottom-0 left-0 right-0">
           <svg viewBox="0 0 1440 100" className="w-full h-auto">
-            <path fill="#F0F7F0" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
+            <path fill="#FFF5F5" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
           </svg>
         </div>
       </section>
@@ -275,16 +291,16 @@ const Beranda = () => {
             whileHover={{ y: -5 }}
             className="glass-card glass-card-hover rounded-[2.5rem] p-8 md:p-10 transition-all duration-300"
           >
-            <div className="text-emerald-600 mb-4">
+            <div className="text-red-600 mb-4">
               <Building2 size={36} />
             </div>
-            <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-green-500">
+            <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-rose-500">
               LPTK – Universitas Lambung Mangkurat
             </h3>
             <p className="text-gray-700 mt-4 text-base leading-relaxed">
             Menjadi program pendidikan profesi guru yang unggul dalam menghasilkan guru profesional, berdaya saing global, serta berkomitmen terhadap pengembangan pendidikan berkelanjutan berbasis IPTEKS berkearifan lokal lingkungan lahan basah.
             </p>
-            <div className="flex flex-wrap gap-4 mt-6 text-sm font-medium text-emerald-600">
+            <div className="flex flex-wrap gap-4 mt-6 text-sm font-medium text-red-600">
               <span className="flex items-center gap-1"><MapPin size={14} /> Banjarmasin</span>
               <span className="flex items-center gap-1"><Award size={14} /> Akreditasi Unggul</span>
             </div>
@@ -295,16 +311,16 @@ const Beranda = () => {
             whileHover={{ y: -5 }}
             className="glass-card glass-card-hover rounded-[2.5rem] p-8 md:p-10 transition-all duration-300"
           >
-            <div className="text-green-600 mb-4">
+            <div className="text-rose-600 mb-4">
               <School size={36} />
             </div>
-            <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-teal-500">
+            <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-red-500">
               Sekolah PPL – SMP Negeri 2 Banjarmasin
             </h3>
             <p className="text-gray-700 mt-4 text-base leading-relaxed">
               Sekolah mitra tempat pelaksanaan PPL Terbimbing. SMP Negeri (SMPN) 2 Banjarmasin, biasa disngkat SPENDA merupakan salah satu Sekolah Menengah Pertama Negeri yang ada di Provinsi Kalimantan Selatan, Indonesia.
             </p>
-            <div className="flex flex-wrap gap-4 mt-6 text-sm font-medium text-green-600">
+            <div className="flex flex-wrap gap-4 mt-6 text-sm font-medium text-rose-600">
               <span className="flex items-center gap-1"><MapPin size={14} /> Jl. Batu Benawa Raya No.33</span>
               <span className="flex items-center gap-1"><School size={14} /> Sekolah Negeri</span>
             </div>
@@ -313,45 +329,40 @@ const Beranda = () => {
         </div>
       </motion.section>
 
-      {/* Fitur Kartu */}
+      {/* Informasi E-Portfolio 2 */}
       <motion.section
-        variants={stagger}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.2 }}
-        className="w-full py-20 px-6 md:px-12 lg:px-24"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+        viewport={{ once: true }}
+        className="w-full py-16 px-6 md:px-12 lg:px-24"
       >
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900">Komponen E-Portfolio</h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mt-4 rounded-full"></div>
+        <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900">Tentang E-Portfolio 2</h2>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mt-4 rounded-full"></div>
           <p className="text-gray-500 mt-4 max-w-2xl mx-auto">
-            Telusuri setiap bagian untuk melihat proses pembelajaran dan praktik mengajar saya.
+            E-Portfolio 2 berisi refleksi akhir PPL Terbimbing dan filosofi mengajar sebagai calon guru profesional.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {features.map((item, idx) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          {eportfolioInfo.map((item, idx) => (
             <motion.div
               key={idx}
               variants={fadeInUp}
-              whileHover={{ y: -12, scale: 1.03 }}
-              className="glass-card glass-card-hover rounded-[2.5rem] overflow-hidden transition-all duration-300 group"
+              whileHover={{ y: -8, scale: 1.02 }}
+              className="glass-card glass-card-hover rounded-[2.5rem] p-8 text-center transition-all duration-300"
             >
-              <Link to={item.link} className="block p-8 text-center relative">
-                <div className="flex justify-center mb-6 group-hover:scale-110 transition-transform duration-300 drop-shadow-md">
-                  {item.icon}
-                </div>
-                <h3 className="text-xl font-bold text-gray-800 mb-3">{item.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
-                <span className="inline-flex items-center mt-6 text-green-600 font-semibold text-sm group-hover:gap-2 transition-all">
-                  Selengkapnya
-                  <ChevronRight size={14} className="ml-1" />
-                </span>
-              </Link>
+              <div className="flex justify-center mb-4">{item.icon}</div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{item.title}</h3>
+              <p className="text-gray-600">{item.desc}</p>
             </motion.div>
           ))}
         </div>
       </motion.section>
+
+      {/* Fitur Kartu */}
+      
 
       {/* Statistik */}
       <div className="w-full py-16 px-6 md:px-12 lg:px-24">
@@ -362,7 +373,7 @@ const Beranda = () => {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
-            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-emerald-600">
+            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-rose-600">
               <AnimatedNumber value={3} />
             </div>
             <div className="text-gray-600 font-medium mt-2">Siklus PPL</div>
@@ -373,7 +384,7 @@ const Beranda = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             viewport={{ once: true }}
           >
-            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 to-green-500">
+            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-rose-500 to-red-500">
               <AnimatedNumber value={8} />+
             </div>
             <div className="text-gray-600 font-medium mt-2">Artefak</div>
@@ -384,7 +395,7 @@ const Beranda = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-teal-500 to-green-500">
+            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-red-500 to-rose-500">
               <AnimatedNumber value={2} />
             </div>
             <div className="text-gray-600 font-medium mt-2">Pembimbing</div>
@@ -395,7 +406,7 @@ const Beranda = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             viewport={{ once: true }}
           >
-            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-green-700 to-emerald-600">
+            <div className="text-4xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-red-700 to-rose-600">
               100%
             </div>
             <div className="text-gray-600 font-medium mt-2">Refleksi</div>
@@ -406,11 +417,11 @@ const Beranda = () => {
       {/* Kutipan Inspiratif */}
       <div className="w-full py-16 px-6 md:px-12 lg:px-24">
         <div className="max-w-4xl mx-auto glass-card rounded-[2.5rem] p-10 text-center">
-          <Quote size={36} className="text-green-500 mb-4 mx-auto" />
+          <Quote size={36} className="text-red-500 mb-4 mx-auto" />
           <p className="text-2xl md:text-3xl italic font-light text-gray-800 leading-relaxed">
-          “Setiap orang menjadi guru, setiap rumah menjadi sekolah.”
+          “Guru adalah pejuang tulus tanpa tanda jasa mencerdaskan bangsa.”
           </p>
-          <p className="mt-6 text-green-600 font-medium">- KHD</p>
+          <p className="mt-6 text-red-600 font-medium">- KHD</p>
         </div>
       </div>
 
@@ -418,9 +429,9 @@ const Beranda = () => {
       <footer className="w-full bg-gray-900/90 backdrop-blur-md text-gray-300 py-8 text-center text-sm md:text-base mt-12">
         <div className="max-w-4xl mx-auto px-6">
           <p className="opacity-80">
-            © 2025 — E-Portfolio PPG Calon Guru | Universitas Lambung Mangkurat | PPL di SMPN 2 Banjarmasin
+            © 2025 — E-Portfolio 2 PPG Calon Guru - Refleksi Akhir PPL Terbimbing | Universitas Lambung Mangkurat | SMPN 2 Banjarmasin
           </p>
-          <p className="mt-1 text-xs opacity-60">Menjadi guru profesional, berawal dari praktik yang bermakna.</p>
+          <p className="mt-1 text-xs opacity-60">Merumuskan prinsip dan nilai sebagai guru profesional.</p>
         </div>
       </footer>
     </div>

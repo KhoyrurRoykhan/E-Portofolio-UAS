@@ -16,19 +16,19 @@ import {
 const ModelGuru = () => {
   const misi = [
     {
-      ikon: <Target size={32} className="text-green-600" />,
+      ikon: <Target size={32} className="text-red-600" />,
       judul: 'Misi Utama',
       deskripsi:
         'Menjadi guru profesional yang tidak hanya mentransfer ilmu, tetapi juga membangun karakter, kreativitas, dan daya pikir kritis siswa di era digital.',
     },
     {
-      ikon: <Compass size={32} className="text-emerald-500" />,
+      ikon: <Compass size={32} className="text-rose-500" />,
       judul: 'Arah Pengembangan',
       deskripsi:
         'Mengintegrasikan teknologi pendidikan secara bijak, menciptakan pembelajaran yang inklusif, dan menanamkan nilai-nilai lokal dalam setiap praktik mengajar.',
     },
     {
-      ikon: <Lightbulb size={32} className="text-teal-500" />,
+      ikon: <Lightbulb size={32} className="text-red-400" />,
       judul: 'Inspirasi',
       deskripsi:
         'Terinspirasi oleh guru-guru teladan yang mampu mengubah tantangan menjadi peluang, saya ingin menjadi pendidik yang selalu belajar dan beradaptasi.',
@@ -37,25 +37,25 @@ const ModelGuru = () => {
 
   const kompetensi = [
     {
-      ikon: <BookOpen size={28} className="text-emerald-500" />,
+      ikon: <BookOpen size={28} className="text-rose-500" />,
       label: 'Kompetensi Pedagogik',
       detail:
         'Menguasai teori belajar dan prinsip pembelajaran yang mendidik, mampu menyusun RPP berdiferensiasi, dan melaksanakan penilaian autentik.',
     },
     {
-      ikon: <Brain size={28} className="text-green-600" />,
+      ikon: <Brain size={28} className="text-red-600" />,
       label: 'Kompetensi Profesional',
       detail:
         'Menguasai materi Informatika secara mendalam, termasuk pemrograman dan computational thinking, serta mampu mengaitkannya dengan kehidupan nyata.',
     },
     {
-      ikon: <Heart size={28} className="text-teal-500" />,
+      ikon: <Heart size={28} className="text-red-400" />,
       label: 'Kompetensi Sosial',
       detail:
         'Berkomunikasi efektif dengan siswa, rekan sejawat, orang tua, dan masyarakat; mampu bekerja sama dalam tim serta menghargai keberagaman.',
     },
     {
-      ikon: <Shield size={28} className="text-emerald-600" />,
+      ikon: <Shield size={28} className="text-rose-600" />,
       label: 'Kompetensi Kepribadian',
       detail:
         'Menjadi teladan bagi siswa: jujur, disiplin, bertanggung jawab, sabar, dan memiliki etos kerja tinggi.',
@@ -63,12 +63,12 @@ const ModelGuru = () => {
   ];
 
   const karakter = [
-    { ikon: <Sparkles size={24} className="text-emerald-400" />, sifat: 'Kreatif & Inovatif' },
-    { ikon: <Star size={24} className="text-teal-400" />, sifat: 'Empati & Peduli' },
-    { ikon: <Shield size={24} className="text-green-400" />, sifat: 'Tangguh & Pantang Menyerah' },
-    { ikon: <Heart size={24} className="text-emerald-400" />, sifat: 'Berintegritas' },
-    { ikon: <Compass size={24} className="text-green-500" />, sifat: 'Adaptif & Fleksibel' },
-    { ikon: <Target size={24} className="text-teal-500" />, sifat: 'Berorientasi pada Siswa' },
+    { ikon: <Sparkles size={24} className="text-rose-400" />, sifat: 'Kreatif & Inovatif' },
+    { ikon: <Star size={24} className="text-red-400" />, sifat: 'Empati & Peduli' },
+    { ikon: <Shield size={24} className="text-rose-500" />, sifat: 'Tangguh & Pantang Menyerah' },
+    { ikon: <Heart size={24} className="text-red-400" />, sifat: 'Berintegritas' },
+    { ikon: <Compass size={24} className="text-rose-500" />, sifat: 'Adaptif & Fleksibel' },
+    { ikon: <Target size={24} className="text-red-500" />, sifat: 'Berorientasi pada Siswa' },
   ];
 
   const fadeInUp = {
@@ -82,11 +82,11 @@ const ModelGuru = () => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#F0F7F0] relative overflow-hidden">
-      {/* Header - Hijau */}
-      <section className="relative w-full bg-gradient-to-br from-[#059669] via-[#047857] to-[#065F46] text-white py-20 md:py-28 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-green-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
+    <div className="w-full min-h-screen bg-[#FFF5F5] relative overflow-hidden">
+      {/* Header - Merah */}
+      <section className="relative w-full bg-gradient-to-br from-[#DC2626] via-[#B91C1C] to-[#991B1B] text-white py-20 md:py-28 overflow-hidden">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-rose-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
         <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px] z-0"></div>
         <div className="relative z-10 w-full px-6 md:px-12 lg:px-24 text-center">
           <motion.h1
@@ -108,7 +108,7 @@ const ModelGuru = () => {
         </div>
         <div className="absolute bottom-0 left-0 right-0">
           <svg viewBox="0 0 1440 100" className="w-full h-auto">
-            <path fill="#F0F7F0" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
+            <path fill="#FFF5F5" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
           </svg>
         </div>
       </section>
@@ -124,10 +124,10 @@ const ModelGuru = () => {
           className="mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
-            <Target size={36} className="text-green-600" />
+            <Target size={36} className="text-red-600" />
             Misi & Arah Pengembangan
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {misi.map((item, idx) => (
               <motion.div
@@ -153,10 +153,10 @@ const ModelGuru = () => {
           className="mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
-            <BookOpen size={36} className="text-green-600" />
+            <BookOpen size={36} className="text-red-600" />
             Kompetensi yang Dibangun
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {kompetensi.map((item, idx) => (
               <motion.div
@@ -184,10 +184,10 @@ const ModelGuru = () => {
           className="mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
-            <Heart size={36} className="text-green-600" />
+            <Heart size={36} className="text-red-600" />
             Karakter yang Ingin Ditanamkan
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
           <div className="flex flex-wrap justify-center gap-4">
             {karakter.map((item, idx) => (
               <motion.div
@@ -213,11 +213,11 @@ const ModelGuru = () => {
           viewport={{ once: true }}
           className="mt-8 glass-card rounded-[2.5rem] p-8 md:p-10 text-center"
         >
-          <Target size={36} className="text-green-400 mx-auto mb-4" />
+          <Target size={36} className="text-red-400 mx-auto mb-4" />
           <p className="text-xl md:text-2xl italic font-light text-gray-800 leading-relaxed max-w-3xl mx-auto">
           “Pendidikan harus membuat orang berpikir dan merasa.”
           </p>
-          <p className="mt-6 text-green-600 font-semibold">— KHD</p>
+          <p className="mt-6 text-red-600 font-semibold">— KHD</p>
         </motion.div>
       </div>
 

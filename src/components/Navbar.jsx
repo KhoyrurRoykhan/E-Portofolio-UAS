@@ -10,9 +10,9 @@ const Navbar = () => {
   const navItems = [
     { path: '/', label: 'Beranda' },
     { path: '/profil', label: 'Profil' },
-    { path: '/artefak', label: 'Analisis Artefak' },
-    { path: '/penilaian', label: 'Penilaian' },
-    { path: '/model-guru', label: 'Model Guru' }, // ✅ ditambahkan
+    { path: '/artefak', label: 'Refleksi Akhir' },
+    // { path: '/penilaian', label: 'Penilaian' },
+    { path: '/model-guru', label: 'Filosofi Mengajar' }, // ✅ ditambahkan
   ];
 
   return (
@@ -22,10 +22,10 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-2 group">
-              <div className="p-1.5 rounded-lg bg-gradient-to-br from-green-600 to-emerald-600 text-white shadow-md group-hover:shadow-lg transition-all duration-300">
+              <div className="p-1.5 rounded-lg bg-gradient-to-br from-red-600 to-rose-600 text-white shadow-md group-hover:shadow-lg transition-all duration-300">
                 <GraduationCap size={20} />
               </div>
-              <span className="font-bold text-xl bg-clip-text text-transparent bg-gradient-to-r from-green-700 to-emerald-700">
+              <span className="font-bold text-xl bg-clip-text text-transparent bg-gradient-to-r from-red-700 to-rose-700">
                 E-Portofolio
               </span>
             </Link>
@@ -40,8 +40,8 @@ const Navbar = () => {
                 className={({ isActive }) =>
                   `relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
                     isActive
-                      ? 'text-green-700 bg-green-50'
-                      : 'text-gray-600 hover:text-green-700 hover:bg-gray-50'
+                      ? 'text-red-700 bg-red-50'
+                      : 'text-gray-600 hover:text-red-700 hover:bg-gray-50'
                   }`
                 }
               >
@@ -49,7 +49,7 @@ const Navbar = () => {
                   <>
                     {item.label}
                     {isActive && (
-                      <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/2 h-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full" />
+                      <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/2 h-0.5 bg-gradient-to-r from-red-500 to-rose-500 rounded-full" />
                     )}
                   </>
                 )}
@@ -61,7 +61,7 @@ const Navbar = () => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg text-gray-600 hover:text-green-700 hover:bg-gray-100 transition-colors focus:outline-none"
+              className="p-2 rounded-lg text-gray-600 hover:text-red-700 hover:bg-gray-100 transition-colors focus:outline-none"
               aria-label="Toggle menu"
             >
               {isOpen ? <X size={22} /> : <Menu size={22} />}
@@ -89,8 +89,8 @@ const Navbar = () => {
                   className={({ isActive }) =>
                     `block px-4 py-3 rounded-xl text-base font-medium transition-all duration-200 ${
                       isActive
-                        ? 'text-green-700 bg-green-50 shadow-sm'
-                        : 'text-gray-600 hover:text-green-700 hover:bg-gray-50'
+                        ? 'text-red-700 bg-red-50 shadow-sm'
+                        : 'text-gray-600 hover:text-red-700 hover:bg-gray-50'
                     }`
                   }
                 >

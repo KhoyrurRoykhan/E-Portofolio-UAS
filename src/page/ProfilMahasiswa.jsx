@@ -26,17 +26,17 @@ const ProfilMahasiswa = () => {
       {
         judul: "Kuliner Khas",
         deskripsi: "Soto Banjar, Apam, dan Ikan Haruan Bakar",
-        ikon: <Coffee className="w-8 h-8 text-emerald-500" />,
+        ikon: <Coffee className="w-8 h-8 text-red-500" />,
       },
       {
         judul: "Budaya",
         deskripsi: "Madihin, Bapandung, dan tradisi lisan lainnya",
-        ikon: <Music className="w-8 h-8 text-green-600" />,
+        ikon: <Music className="w-8 h-8 text-rose-600" />,
       },
       {
         judul: "Tempat Ikonik",
         deskripsi: "Pasar Terapung, Pulau Kembang, dan Menara Pandang",
-        ikon: <TreePine className="w-8 h-8 text-teal-500" />,
+        ikon: <TreePine className="w-8 h-8 text-red-400" />,
       },
     ],
     riwayatPendidikan: [
@@ -45,14 +45,14 @@ const ProfilMahasiswa = () => {
         nama: "SMKN 3 Marabahan",
         jurusan: "Teknik Komputer dan Jaringan",
         ikon: <School className="w-6 h-6" />,
-        warna: "from-green-500 to-emerald-500",
+        warna: "from-red-500 to-rose-500",
       },
       {
         jenjang: "S-1",
         nama: "FKIP Universitas Lambung Mangkurat",
         jurusan: "Pendidikan Komputer",
         ikon: <GraduationCap className="w-6 h-6" />,
-        warna: "from-emerald-500 to-teal-500",
+        warna: "from-rose-500 to-red-500",
       },
     ],
     inspirasi: `Sejak kecil, saya terpesona oleh cara teknologi mengubah dunia. Guru pertama yang mengenalkan saya pada komputer di SMK menanamkan keyakinan bahwa setiap siswa, dari mana pun asalnya, berhak mendapatkan pendidikan berkualitas. Dari situlah saya bertekad menjadi guru profesional yang tak hanya mengajar, tetapi juga membimbing siswa menemukan potensinya di era digital. Melalui PPL Terbimbing dan pendalaman pedagogi modern, saya ingin membawa suasana kelas yang interaktif, kreatif, dan inklusif.`,
@@ -71,11 +71,11 @@ const ProfilMahasiswa = () => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#F0F7F0] relative overflow-hidden">
-      {/* Hero Profile - Hijau */}
-      <section className="relative w-full bg-gradient-to-br from-[#059669] via-[#047857] to-[#065F46] text-white py-20 md:py-28 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-green-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
+    <div className="w-full min-h-screen bg-[#FFF5F5] relative overflow-hidden">
+      {/* Hero Profile - Merah */}
+      <section className="relative w-full bg-gradient-to-br from-[#DC2626] via-[#B91C1C] to-[#991B1B] text-white py-20 md:py-28 overflow-hidden">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-300/40 rounded-full mix-blend-overlay filter blur-3xl floating-shape"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-rose-300/30 rounded-full mix-blend-overlay filter blur-3xl floating-shape-delayed"></div>
         <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px] z-0"></div>
 
         <div className="relative z-10 w-full px-6 md:px-12 lg:px-24 flex flex-col md:flex-row items-center justify-between gap-10">
@@ -118,14 +118,14 @@ const ProfilMahasiswa = () => {
                 alt={profile.name}
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/20 to-emerald-300/30"></div>
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/20 to-red-300/30"></div>
             </div>
           </motion.div>
         </div>
 
         <div className="absolute bottom-0 left-0 right-0">
           <svg viewBox="0 0 1440 100" className="w-full h-auto">
-            <path fill="#F0F7F0" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
+            <path fill="#FFF5F5" d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,74.7C672,75,768,53,864,42.7C960,32,1056,32,1152,37.3C1248,43,1344,53,1392,58.7L1440,64L1440,100L0,100Z" />
           </svg>
         </div>
       </section>
@@ -141,10 +141,10 @@ const ProfilMahasiswa = () => {
           className="mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
-            <BookOpen size={36} className="text-green-600" />
+            <BookOpen size={36} className="text-red-600" />
             Riwayat Pendidikan
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {profile.riwayatPendidikan.map((item, idx) => (
               <motion.div
@@ -172,10 +172,10 @@ const ProfilMahasiswa = () => {
           className="mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
-            <Building2 size={36} className="text-green-600" />
+            <Building2 size={36} className="text-red-600" />
             Keunikan Daerah Asal
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-500 via-emerald-500 to-teal-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {profile.keunikanDaerah.map((item, idx) => (
               <motion.div
@@ -200,9 +200,9 @@ const ProfilMahasiswa = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <div className="glass-card glass-card-hover rounded-[2.5rem] p-8 md:p-10 border-l-4 border-green-500">
+          <div className="glass-card glass-card-hover rounded-[2.5rem] p-8 md:p-10 border-l-4 border-red-500">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-              <Award className="w-8 h-8 text-green-600" />
+              <Award className="w-8 h-8 text-red-600" />
               Inspirasi & Tujuan Menjadi Guru Profesional
             </h2>
             <p className="text-gray-700 leading-relaxed whitespace-pre-line text-lg">
@@ -220,11 +220,11 @@ const ProfilMahasiswa = () => {
           className="text-center py-8"
         >
           <div className="glass-card rounded-[2.5rem] p-10 max-w-4xl mx-auto">
-            <Quote size={40} className="text-green-400 mb-4 mx-auto" />
+            <Quote size={40} className="text-red-400 mb-4 mx-auto" />
             <p className="text-2xl md:text-3xl italic font-light text-gray-800 leading-relaxed">
               {profile.kutipan}
             </p>
-            <p className="mt-6 text-green-600 font-semibold flex items-center justify-center gap-1">
+            <p className="mt-6 text-red-600 font-semibold flex items-center justify-center gap-1">
               <ChevronRight size={16} /> KHD
             </p>
           </div>
