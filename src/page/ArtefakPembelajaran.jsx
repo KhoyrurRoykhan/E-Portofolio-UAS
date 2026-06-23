@@ -12,6 +12,10 @@ import {
   TrendingUp,
   RefreshCw,
   ClipboardCheck,
+  User,
+  Target,
+  MessageSquare,
+  Award,
 } from 'lucide-react';
 
 const ArtefakPembelajaran = () => {
@@ -35,7 +39,7 @@ const ArtefakPembelajaran = () => {
     ],
   };
 
-  // Data Analisis Artefak - Berdasarkan Refleksi Aktual
+  // Data Analisis Artefak - Berdasarkan Refleksi Aktual (Diperkaya)
   const analisisArtefak = {
     kendala: [
       'Keterbatasan waktu (60 menit) menyebabkan latihan mandiri dan asesmen tertulis tidak selesai pada Siklus 1 Pertemuan 1',
@@ -43,14 +47,18 @@ const ArtefakPembelajaran = () => {
       'Keterlambatan masuk kelas mengurangi waktu praktik efektif (Siklus 2 Pertemuan 1)',
       'Konsep clone pada Scratch sulit dipahami siswa karena tidak ada pengenalan terpisah (Siklus 3 Pertemuan 2)',
       'Loading Scratch lambat dan akses internet tidak stabil menghambat praktik (Siklus 1 Pertemuan 1 & 2)',
+      'Siswa kesulitan membedakan sprite asli vs clone pada pembuatan laser (Siklus 3 Pertemuan 2)',
+      'Sinyal internet tidak merata di kelas menghambat akses Scratch (Siklus 1 P2 & Siklus 2 P1)',
     ],
     teori: [
       'Teori Konstruktivisme - Siswa membangun pengetahuan melalui pengalaman langsung membuat program Scratch dan Blockly',
       'Teori Belajar Bruner - Pembelajaran melalui penemuan (discovery learning) saat siswa bereksplorasi dengan blok kode',
+      'Teori Vygotsky (ZPD) - Tutor sebaya yang terjadi secara alami membantu siswa dalam Zone of Proximal Development',
       'Pembelajaran Berdiferensiasi - Menyesuaikan dengan kecepatan belajar siswa (flipbook sebagai scaffolding mandiri)',
       'Model Direct Instruction dengan pendekatan gamifikasi - Terbukti efektif pada Siklus 1 Pertemuan 3 dan Siklus 3 Pertemuan 1',
       'Pendekatan Project-Based Learning (PBL) spiral - Pengembangan proyek bertahap dari game tangkap ke game roket',
       'Pair Programming - Digunakan pada Siklus 1 Pertemuan 2 untuk mengatasi keterbatasan perangkat',
+      'Teori Ki Hajar Dewantara - Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani (guru sebagai demonstrator, fasilitator, dan pendorong)',
     ],
     faktorKeberhasilan: [
       'Penggunaan flipbook panduan langkah-demi-langkah sangat efektif memandu kemandirian siswa (Siklus 2 Pertemuan 2 & 3)',
@@ -59,6 +67,7 @@ const ArtefakPembelajaran = () => {
       'Pendekatan gamifikasi dengan tantangan level meningkatkan motivasi siswa',
       'Gotong royong dan tutor sebaya terjadi secara alami saat siswa lebih cepat membantu teman',
       'Apersepsi yang mengaitkan pengalaman siswa dengan game dan animasi efektif membangun kesiapan mental',
+      'Kehadiran flipbook sebagai solusi scaffolding mandiri yang membuat siswa tidak selalu bergantung pada guru',
     ],
     perubahan: [
       'Mengurangi porsi penjelasan di depan kelas dan mengganti dengan video tutorial singkat yang bisa diputar ulang (Siklus 1 Pertemuan 1)',
@@ -69,10 +78,94 @@ const ArtefakPembelajaran = () => {
       'Mengajarkan konsep clone secara terpisah dengan proyek mini sebelum diintegrasikan ke game (Siklus 3 Pertemuan 2)',
       'Mengubah asesmen tertulis menjadi kuis lisan interaktif dan penugasan refleksi di luar jam pelajaran',
       'Menambahkan sesi "debugging challenge" dan "code review" untuk mengasah kemampuan analisis kode',
+      'Menyisipkan pertanyaan analitis selama demonstrasi untuk melatih berpikir kritis (berdasarkan saran DPL)',
+      'Memberikan ruang bagi siswa untuk memodifikasi proyek secara kreatif (berdasarkan saran DPL)',
     ],
   };
 
-  // Media Flipbook (link sudah diperbarui)
+  // Data Refleksi Akhir
+  const refleksiAkhir = {
+    pembelajaran: [
+      'Perencanaan pembelajaran yang adaptif dengan mempertimbangkan karakteristik siswa, sarana prasarana, dan alokasi waktu',
+      'Pentingnya pemilihan media pembelajaran yang tepat (Scratch, Blockly Games, Flipbook)',
+      'Manajemen waktu dan kemampuan beradaptasi dengan kondisi tidak terduga',
+      'Kegiatan apersepsi yang menghubungkan materi dengan pengalaman siswa sangat efektif membangun motivasi',
+      'Asesmen tidak harus selalu tertulis; alternatif seperti tanya jawab lisan dan tugas rumah lebih efektif',
+      'Tutor sebaya dan gotong royong alami antar siswa menjadi sumber belajar yang berharga',
+    ],
+    tantanganDanSolusi: [
+      {
+        tantangan: 'Keterbatasan waktu (60 menit)',
+        solusi: 'Memangkas fase orientasi, mengubah asesmen menjadi tugas rumah, integrasi pengecekan pemahaman melalui tanya jawab lisan'
+      },
+      {
+        tantangan: 'Lab komputer tidak tersedia',
+        solusi: 'Pair programming, bagikan file via Bluetooth/Share-it, lembar kerja cetak bergambar, blended offline-online'
+      },
+      {
+        tantangan: 'Konsep clone pada Scratch sulit dipahami',
+        solusi: 'Ajarkan terpisah dengan proyek mini, diagram alur "lahir-bekerja-mati" klon di flipbook, tutor sebaya'
+      },
+      {
+        tantangan: 'Keterlambatan masuk kelas',
+        solusi: 'Pangkas orientasi, fokus pada demonstrasi, berikan tantangan minimal yang bisa diselesaikan dalam waktu singkat'
+      },
+      {
+        tantangan: 'Pembinaan sikap kritis dan kreatif (catatan DPL)',
+        solusi: 'Menyisipkan pertanyaan analitis selama demonstrasi, pendekatan problem-solving, debugging challenge'
+      },
+    ],
+    umpanBalik: {
+      guruPamong: [
+        'Tingkatkan manajemen waktu yang lebih ketat, batasi durasi orientasi-demonstrasi',
+        'Siapkan alternatif pembelajaran seperti simulasi unplugged jika terpaksa di kelas tanpa lab',
+        'Bentuk kelompok kecil dengan satu perangkat yang memadai untuk mengurangi beban jaringan',
+        'Sediakan panduan cetak langkah-langkah kode (flipbook) agar siswa mandiri',
+        'Tambahkan sesi "siswa mengajari siswa" untuk memperkuat gotong royong',
+        'Kembangkan flipbook dengan gambar lebih besar dan cetak untuk kondisi darurat',
+        'Integrasikan kuis pemahaman dengan platform seperti Quizizz',
+        'Tambahkan sesi "debugging challenge" di akhir pembelajaran',
+        'Konsep clone diajarkan terpisah dengan proyek mini sebelum diintegrasikan',
+        'Sediakan diagram alur "lahir-bekerja-mati" klon di flipbook',
+      ],
+      dosenPembimbing: [
+        'Kurangi materi yang terlalu banyak agar semua aktivitas dapat dilaksanakan',
+        'Bina sikap kritis siswa dengan menyelingi demonstrasi dengan pertanyaan',
+        'Kembangkan kreativitas siswa dengan memberikan ruang eksplorasi',
+        'Lakukan refleksi di setiap akhir pembelajaran',
+        'Sampaikan manfaat pembelajaran agar siswa memahami tujuan',
+        'Tingkatkan komunikasi antara guru-siswa dan siswa-siswa',
+        'Tumbuhkan sikap gotong royong melalui kerja kelompok',
+      ],
+    },
+    rencanaPerbaikan: {
+      perencanaan: [
+        'Menyusun RPP yang lebih fleksibel dengan time buffer untuk kendala teknis',
+        'Menyiapkan contingency plan untuk setiap pertemuan (skenario A: lab tersedia, skenario B: tanpa lab)',
+        'Mengembangkan modul ajar digital (flipbook interaktif) yang dapat diakses di berbagai perangkat',
+      ],
+      pelaksanaan: [
+        'Mengurangi porsi ceramah dan meningkatkan porsi praktik mandiri siswa',
+        'Menyisipkan pertanyaan kritis di setiap fase demonstrasi',
+        'Menerapkan pendekatan project-based learning yang berkelanjutan',
+        'Menggunakan variasi metode: demonstrasi, praktik terbimbing, praktik mandiri, dan tutor sebaya',
+      ],
+      evaluasi: [
+        'Menggunakan asesmen formatif yang berkelanjutan (checkpoint, kuis lisan, observasi)',
+        'Mengintegrasikan refleksi siswa di setiap akhir pertemuan',
+        'Menyediakan rubrik penilaian yang jelas dan sederhana',
+        'Memanfaatkan platform digital (Quizizz, Google Forms) untuk asesmen interaktif',
+      ],
+      pengembanganDiri: [
+        'Memperdalam pemahaman tentang konsep pemrograman (clone, variabel, kondisi)',
+        'Mengembangkan keterampilan komunikasi dan fasilitasi diskusi',
+        'Mempelajari lebih banyak platform pembelajaran interaktif (Code.org, Replit, dll.)',
+        'Membangun bank media pembelajaran yang dapat digunakan dalam berbagai kondisi',
+      ],
+    },
+  };
+
+  // Media Flipbook (TETAP SEPERTI AWAL - tidak diubah)
   const flipbooks = [
     {
       judul: 'Flipbook - Pengenalan Scratch Dasar',
@@ -89,14 +182,14 @@ const ArtefakPembelajaran = () => {
   // Game Scratch (hasil kerja siswa)
   const scratchGames = [
     {
-      judul: 'Game Tangkap',
-      deskripsi: 'Game sederhana menangkap objek - dibuat oleh siswa',
+      judul: 'Game Tangkap Apel',
+      deskripsi: 'Game sederhana menangkap apel dengan ember - dibuat oleh siswa Kelas 8F',
       embedUrl: 'https://scratch.mit.edu/projects/1326329704/embed',
       link: 'https://scratch.mit.edu/projects/1326329704',
     },
     {
       judul: 'Game Tembak Meteor',
-      deskripsi: 'Game menembak meteor di luar angkasa - dibuat oleh siswa',
+      deskripsi: 'Game menembak meteor di luar angkasa dengan laser - dibuat oleh siswa Kelas 8E',
       embedUrl: 'https://scratch.mit.edu/projects/1326330920/embed',
       link: 'https://scratch.mit.edu/projects/1326330920',
     },
@@ -106,6 +199,7 @@ const ArtefakPembelajaran = () => {
     { id: 'rpp', label: 'Rencana Pembelajaran', icon: <BookOpen size={18} /> },
     { id: 'media', label: 'Media Flipbook', icon: <MonitorPlay size={18} /> },
     { id: 'hasil', label: 'Hasil Kerja Siswa', icon: <Gamepad2 size={18} /> },
+    { id: 'refleksi', label: 'Refleksi Akhir', icon: <ClipboardCheck size={18} /> },
   ];
 
   const fadeInUp = {
@@ -148,7 +242,7 @@ const ArtefakPembelajaran = () => {
     </motion.div>
   );
 
-  // Render Media Flipbook
+  // Render Media Flipbook (TETAP SEPERTI AWAL)
   const renderMedia = () => (
     <motion.div variants={stagger} initial="hidden" animate="visible" className="grid grid-cols-1 md:grid-cols-2 gap-6">
       {flipbooks.map((item, i) => (
@@ -164,6 +258,7 @@ const ArtefakPembelajaran = () => {
           <a
             href={item.link}
             target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-red-600 mt-4 font-medium hover:text-red-800 transition-colors"
           >
             Buka Flipbook <ExternalLink size={14} />
@@ -175,24 +270,236 @@ const ArtefakPembelajaran = () => {
 
   // Render Hasil Kerja Siswa
   const renderHasilSiswa = () => (
-    <motion.div variants={stagger} initial="hidden" animate="visible" className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-      {scratchGames.map((game, i) => (
-        <motion.div key={i} variants={fadeInUp} className="glass-card rounded-[2rem] p-6">
-          <h3 className="text-xl font-bold text-gray-900">{game.judul}</h3>
-          <p className="text-gray-600 text-sm mt-2">{game.deskripsi}</p>
-          <div className="mt-4 aspect-video bg-gray-100/50 backdrop-blur-sm rounded-xl overflow-hidden border border-white/40">
-            <iframe src={game.embedUrl} className="w-full h-full" title={game.judul} allowFullScreen></iframe>
+    <motion.div variants={stagger} initial="hidden" animate="visible" className="space-y-8">
+      {/* Game Scratch */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        {scratchGames.map((game, i) => (
+          <motion.div key={i} variants={fadeInUp} className="glass-card rounded-[2rem] p-6">
+            <h3 className="text-xl font-bold text-gray-900">{game.judul}</h3>
+            <p className="text-gray-600 text-sm mt-2">{game.deskripsi}</p>
+            <div className="mt-4 aspect-video bg-gray-100/50 backdrop-blur-sm rounded-xl overflow-hidden border border-white/40">
+              <iframe src={game.embedUrl} className="w-full h-full" title={game.judul} allowFullScreen></iframe>
+            </div>
+            <a
+              href={game.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-red-600 mt-4 font-medium hover:text-red-800 transition-colors"
+            >
+              Lihat di Scratch <ExternalLink size={14} />
+            </a>
+          </motion.div>
+        ))}
+      </div>
+
+      {/* Dokumentasi Tambahan */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8">
+        <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+          <Award size={24} className="text-red-600" />
+          Dokumentasi Progres Siswa
+        </h3>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60 text-center">
+            <div className="text-3xl font-bold text-red-600">100%</div>
+            <p className="text-sm text-gray-600 mt-1">Partisipasi Aktif (Blockly Games)</p>
           </div>
-          <a
-            href={game.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-red-600 mt-4 font-medium hover:text-red-800 transition-colors"
-          >
-            Lihat di Scratch <ExternalLink size={14} />
-          </a>
-        </motion.div>
-      ))}
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60 text-center">
+            <div className="text-3xl font-bold text-red-600">8/8</div>
+            <p className="text-sm text-gray-600 mt-1">Pertemuan Terlaksana</p>
+          </div>
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60 text-center">
+            <div className="text-3xl font-bold text-red-600">3</div>
+            <p className="text-sm text-gray-600 mt-1">Siklus Pembelajaran</p>
+          </div>
+        </div>
+      </motion.div>
+    </motion.div>
+  );
+
+  // Render Refleksi Akhir
+  const renderRefleksi = () => (
+    <motion.div variants={stagger} initial="hidden" animate="visible" className="space-y-8">
+      {/* Header Refleksi */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 bg-gradient-to-br from-red-50 to-rose-50">
+        <div className="flex items-center gap-3 mb-2">
+          <ClipboardCheck size={32} className="text-red-600" />
+          <h2 className="text-2xl font-extrabold text-gray-900">Refleksi Akhir PPL Terbimbing</h2>
+        </div>
+        <p className="text-gray-600">
+          Analisis produk pembelajaran untuk direfleksikan dalam beberapa aspek
+        </p>
+        <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
+          <div className="bg-white/70 rounded-xl p-3">
+            <span className="font-semibold">Nama:</span> Khoyrur Roykhan
+          </div>
+          <div className="bg-white/70 rounded-xl p-3">
+            <span className="font-semibold">NIM:</span> 2530111713701
+          </div>
+          <div className="bg-white/70 rounded-xl p-3">
+            <span className="font-semibold">Sekolah:</span> SMPN 2 Banjarmasin
+          </div>
+        </div>
+      </motion.div>
+
+      {/* A. Pembelajaran yang Didapat */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 border-l-4 border-red-400">
+        <div className="flex items-center gap-3 mb-4">
+          <User size={28} className="text-red-500" />
+          <h3 className="text-xl font-bold text-gray-900">
+            A. Apa yang telah mahasiswa pelajari sebagai peserta PPG calon guru?
+          </h3>
+        </div>
+        <ul className="space-y-3">
+          {refleksiAkhir.pembelajaran.map((item, idx) => (
+            <li key={idx} className="flex items-start gap-2 text-gray-700">
+              <span className="text-red-400 font-bold mt-1">•</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </motion.div>
+
+      {/* B. Tantangan dan Solusi */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 border-l-4 border-orange-400">
+        <div className="flex items-center gap-3 mb-4">
+          <Target size={28} className="text-orange-500" />
+          <h3 className="text-xl font-bold text-gray-900">
+            B. Pengalaman yang Menantang dan Solusinya
+          </h3>
+        </div>
+        <div className="space-y-4">
+          {refleksiAkhir.tantanganDanSolusi.map((item, idx) => (
+            <div key={idx} className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60">
+              <div className="font-semibold text-red-700">Tantangan: {item.tantangan}</div>
+              <div className="text-gray-700 mt-1">
+                <span className="font-medium text-green-700">Solusi:</span> {item.solusi}
+              </div>
+            </div>
+          ))}
+        </div>
+      </motion.div>
+
+      {/* C. Umpan Balik */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 border-l-4 border-purple-400">
+        <div className="flex items-center gap-3 mb-4">
+          <MessageSquare size={28} className="text-purple-500" />
+          <h3 className="text-xl font-bold text-gray-900">
+            C. Umpan Balik dan Saran Konstruktif
+          </h3>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h4 className="font-semibold text-blue-700 mb-3 flex items-center gap-2">
+              <User size={18} /> Guru Pamong (Muhammad Noor Syadzali, S.Kom., Gr.)
+            </h4>
+            <ul className="space-y-2">
+              {refleksiAkhir.umpanBalik.guruPamong.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2 text-gray-700 text-sm">
+                  <span className="text-blue-400 font-bold mt-1">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-semibold text-rose-700 mb-3 flex items-center gap-2">
+              <User size={18} /> Dosen Pembimbing (Dr. R. Ati Sukmawati, M.Kom.)
+            </h4>
+            <ul className="space-y-2">
+              {refleksiAkhir.umpanBalik.dosenPembimbing.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2 text-gray-700 text-sm">
+                  <span className="text-rose-400 font-bold mt-1">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </motion.div>
+
+      {/* D. Rencana Perbaikan untuk PPL Mandiri */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 border-l-4 border-green-400">
+        <div className="flex items-center gap-3 mb-4">
+          <RefreshCw size={28} className="text-green-500" />
+          <h3 className="text-xl font-bold text-gray-900">
+            D. Rencana Perbaikan untuk PPL Mandiri
+          </h3>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60">
+            <h4 className="font-semibold text-blue-700 mb-2">📋 Perencanaan</h4>
+            <ul className="space-y-1 text-sm text-gray-700">
+              {refleksiAkhir.rencanaPerbaikan.perencanaan.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2">
+                  <span className="text-blue-400">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60">
+            <h4 className="font-semibold text-green-700 mb-2">⚡ Pelaksanaan</h4>
+            <ul className="space-y-1 text-sm text-gray-700">
+              {refleksiAkhir.rencanaPerbaikan.pelaksanaan.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2">
+                  <span className="text-green-400">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60">
+            <h4 className="font-semibold text-purple-700 mb-2">📊 Evaluasi</h4>
+            <ul className="space-y-1 text-sm text-gray-700">
+              {refleksiAkhir.rencanaPerbaikan.evaluasi.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2">
+                  <span className="text-purple-400">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-white/60">
+            <h4 className="font-semibold text-rose-700 mb-2">🚀 Pengembangan Diri</h4>
+            <ul className="space-y-1 text-sm text-gray-700">
+              {refleksiAkhir.rencanaPerbaikan.pengembanganDiri.map((item, idx) => (
+                <li key={idx} className="flex items-start gap-2">
+                  <span className="text-rose-400">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </motion.div>
+
+      {/* Penutup */}
+      <motion.div variants={fadeInUp} className="glass-card rounded-[2rem] p-6 md:p-8 bg-gradient-to-br from-red-50 to-rose-50">
+        <div className="text-center">
+          <h3 className="text-xl font-bold text-gray-900 mb-2">🏁 Penutup</h3>
+          <p className="text-gray-700 max-w-3xl mx-auto">
+            Sepanjang perjalanan PPL Terbimbing dari awal hingga akhir, saya belajar bahwa menjadi guru profesional 
+            bukan hanya tentang menguasai materi, tetapi juga tentang kemampuan beradaptasi, kepekaan terhadap kebutuhan 
+            siswa, kreativitas dalam mengembangkan media dan metode, komitmen untuk terus belajar, dan empati dalam 
+            memahami kesulitan siswa.
+          </p>
+          <div className="mt-4 text-sm text-gray-500">
+            Banjarmasin, Juni 2026
+          </div>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 max-w-lg mx-auto">
+            <div className="bg-white/70 rounded-xl p-4">
+              <div className="font-semibold text-gray-900">Menyetujui</div>
+              <div className="text-sm text-gray-600">Guru Pamong</div>
+              <div className="font-medium text-gray-800 mt-1">Muhammad Noor Syadzali, S.Kom., Gr.</div>
+            </div>
+            <div className="bg-white/70 rounded-xl p-4">
+              <div className="font-semibold text-gray-900">Mengetahui</div>
+              <div className="text-sm text-gray-600">Dosen Pembimbing Lapangan</div>
+              <div className="font-medium text-gray-800 mt-1">Dr. R. Ati Sukmawati, M.Kom.</div>
+            </div>
+          </div>
+        </div>
+      </motion.div>
     </motion.div>
   );
 
@@ -218,7 +525,7 @@ const ArtefakPembelajaran = () => {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto"
           >
-            Rencana Pembelajaran, Media Ajar, dan Hasil Karya Siswa
+            Rencana Pembelajaran, Media Ajar, Hasil Karya Siswa, dan Refleksi Akhir
           </motion.p>
         </div>
         <div className="absolute bottom-0 left-0 right-0">
@@ -259,6 +566,7 @@ const ArtefakPembelajaran = () => {
             {activeTab === 'rpp' && renderRPP()}
             {activeTab === 'media' && renderMedia()}
             {activeTab === 'hasil' && renderHasilSiswa()}
+            {activeTab === 'refleksi' && renderRefleksi()}
           </motion.div>
         </AnimatePresence>
 

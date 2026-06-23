@@ -217,7 +217,7 @@ const Beranda = () => {
               className="hero-glass inline-flex items-center gap-2 mb-8 px-5 py-2.5 rounded-full text-sm md:text-base font-medium text-white"
             >
               <GraduationCap size={18} />
-              <span>E-Portfolio 2 - Refleksi & Filosofi</span>
+              <span>E-Portfolio - Refleksi & Filosofi</span>
             </motion.div>
             <motion.h1
               initial={{ opacity: 0, y: -30 }}
@@ -225,7 +225,7 @@ const Beranda = () => {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 leading-tight tracking-tight"
             >
-              <span className="text-white">E-Portfolio 2</span>{' '}
+              <span className="text-white">E-Portfolio</span>{' '}
               <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#FCA5A5] via-[#F87171] to-[#EF4444]">
                 Refleksi & Filosofi
               </span>

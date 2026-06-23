@@ -11,9 +11,26 @@ import {
   Compass,
   Lightbulb,
   Sparkles,
+  Award,
+  Users,
+  Zap,
+  Feather,
 } from 'lucide-react';
 
 const ModelGuru = () => {
+  // Filosofi Mengajar - 3 Paragraf
+  const filosofi = [
+    {
+      paragraf: `Setiap anak adalah pembelajar unik dengan potensi yang menunggu untuk ditemukan dan dikembangkan. Sebagai calon guru Informatika, saya meyakini bahwa pendidikan bukanlah proses "mengisi ember kosong", melainkan "menyalakan api" membangkitkan rasa ingin tahu, kreativitas, dan kemampuan berpikir kritis siswa. Keyakinan ini sejalan dengan teori Konstruktivisme Piaget dan Vygotsky yang menekankan bahwa pengetahuan dibangun secara aktif oleh siswa melalui pengalaman langsung dan interaksi sosial. Saya percaya bahwa guru berperan sebagai fasilitator yang menyediakan lingkungan belajar yang aman, menantang, dan bermakna, di mana siswa dapat mengeksplorasi, bereksperimen, dan menemukan pengetahuan mereka sendiri.`,
+    },
+    {
+      paragraf: `Dalam konteks pembelajaran Informatika di era digital, saya berpegang pada prinsip "pembelajaran berbasis proyek" (Project-Based Learning) yang dikembangkan oleh John Dewey dan diterapkan secara spiral oleh para pendidik modern. Saya meyakini bahwa siswa belajar paling efektif ketika mereka terlibat dalam tugas-tugas autentik yang relevan dengan kehidupan mereka, seperti membuat game sederhana atau animasi interaktif dengan Scratch. Pendekatan ini tidak hanya mengajarkan keterampilan teknis, tetapi juga mengembangkan computational thinking, kolaborasi, dan kemampuan pemecahan masalah. Saya juga terinspirasi oleh filosofi Ki Hajar Dewantara Ing ngarsa sung tuladha (memberi teladan), ing madya mangun karsa (membangun kemauan), tut wuri handayani (memberi dorongan) yang mengingatkan saya bahwa guru harus hadir sebagai teladan, fasilitator, dan pendorong bagi siswa.`,
+    },
+    {
+      paragraf: `Nilai-nilai yang paling saya junjung dalam praktik mengajar adalah empati, inklusivitas, dan keberpihakan pada siswa. Saya percaya bahwa setiap siswa berhak mendapatkan pendidikan yang berkualitas tanpa memandang latar belakang atau kemampuan awal mereka. Hal ini mendorong saya untuk selalu menerapkan pembelajaran berdiferensiasi, memberikan scaffolding yang sesuai, dan menciptakan ruang bagi siswa untuk belajar sesuai dengan kecepatan dan gaya belajar masing-masing. Pengalaman PPL Terbimbing mengajarkan saya bahwa kegagalan teknis (seperti lab tidak tersedia atau koneksi internet buruk) bukanlah hambatan untuk tetap memberikan pembelajaran yang bermakna. Justru di situlah kreativitas guru diuji untuk terus beradaptasi dan mencari solusi terbaik demi siswa. Saya berkomitmen untuk menjadi guru yang terus belajar, rendah hati, dan selalu mengutamakan kepentingan siswa dalam setiap keputusan yang saya ambil.`,
+    },
+  ];
+
   const misi = [
     {
       ikon: <Target size={32} className="text-red-600" />,
@@ -69,11 +86,51 @@ const ModelGuru = () => {
     { ikon: <Heart size={24} className="text-red-400" />, sifat: 'Berintegritas' },
     { ikon: <Compass size={24} className="text-rose-500" />, sifat: 'Adaptif & Fleksibel' },
     { ikon: <Target size={24} className="text-red-500" />, sifat: 'Berorientasi pada Siswa' },
+    { ikon: <Users size={24} className="text-rose-400" />, sifat: 'Kolaboratif' },
+    { ikon: <Feather size={24} className="text-red-400" />, sifat: 'Reflektif' },
+  ];
+
+  const teoriPendukung = [
+    {
+      ikon: <Brain size={24} className="text-red-500" />,
+      nama: 'Konstruktivisme (Piaget & Vygotsky)',
+      deskripsi: 'Pengetahuan dibangun secara aktif melalui pengalaman dan interaksi sosial.',
+    },
+    {
+      ikon: <BookOpen size={24} className="text-rose-500" />,
+      nama: 'Project-Based Learning (John Dewey)',
+      deskripsi: 'Pembelajaran melalui tugas autentik yang relevan dengan kehidupan siswa.',
+    },
+    {
+      ikon: <Heart size={24} className="text-red-400" />,
+      nama: 'Ki Hajar Dewantara',
+      deskripsi: 'Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani.',
+    },
+    {
+      ikon: <Target size={24} className="text-rose-500" />,
+      nama: 'Pembelajaran Berdiferensiasi (Tomlinson)',
+      deskripsi: 'Menyesuaikan pembelajaran dengan kebutuhan dan gaya belajar siswa.',
+    },
+    {
+      ikon: <Zap size={24} className="text-red-400" />,
+      nama: 'Computational Thinking (Wing)',
+      deskripsi: 'Kemampuan memecahkan masalah dengan cara yang terstruktur dan logis.',
+    },
+    {
+      ikon: <Award size={24} className="text-rose-500" />,
+      nama: 'Scaffolding (Bruner)',
+      deskripsi: 'Memberikan dukungan bertahap yang dilepaskan seiring kemandirian siswa.',
+    },
   ];
 
   const fadeInUp = {
     hidden: { opacity: 0, y: 30 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+  };
+
+  const fadeIn = {
+    hidden: { opacity: 0 },
+    visible: { opacity: 1, transition: { duration: 0.6 } },
   };
 
   const stagger = {
@@ -95,7 +152,7 @@ const ModelGuru = () => {
             transition={{ duration: 0.6 }}
             className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-4 text-white leading-tight tracking-tight"
           >
-            Model Guru yang Dituju
+            Filosofi Mengajar
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }}
@@ -103,7 +160,7 @@ const ModelGuru = () => {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto"
           >
-            Merancang misi, kompetensi, dan karakter untuk menjadi guru profesional yang menginspirasi.
+            Prinsip, keyakinan, dan nilai yang mendasari praktik pengajaran sebagai guru profesional.
           </motion.p>
         </div>
         <div className="absolute bottom-0 left-0 right-0">
@@ -115,6 +172,73 @@ const ModelGuru = () => {
 
       {/* Konten */}
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-12">
+        {/* Filosofi Mengajar - 3 Paragraf */}
+        <motion.section
+          variants={fadeIn}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="mb-16"
+        >
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <Feather size={36} className="text-red-600" />
+            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center">
+              Filosofi Mengajar
+            </h2>
+          </div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-10 rounded-full"></div>
+          <div className="space-y-6">
+            {filosofi.map((item, idx) => (
+              <motion.div
+                key={idx}
+                variants={fadeInUp}
+                whileHover={{ y: -4 }}
+                className="glass-card glass-card-hover rounded-[2rem] p-6 md:p-8 border-l-4 border-red-400 transition-all duration-300"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0 mt-1">
+                    <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 font-bold text-sm">
+                      {idx + 1}
+                    </div>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed text-base md:text-lg">
+                    {item.paragraf}
+                  </p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.section>
+
+        {/* Teori Pendukung */}
+        <motion.section
+          variants={stagger}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="mb-16"
+        >
+          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 text-center mb-4 flex items-center justify-center gap-3">
+            <BookOpen size={36} className="text-red-600" />
+            Teori & Konsep Pendukung
+          </h2>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-10 rounded-full"></div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {teoriPendukung.map((item, idx) => (
+              <motion.div
+                key={idx}
+                variants={fadeInUp}
+                whileHover={{ y: -6, scale: 1.02 }}
+                className="glass-card glass-card-hover rounded-[2rem] p-6 text-center transition-all duration-300"
+              >
+                <div className="flex justify-center mb-3">{item.ikon}</div>
+                <h3 className="text-base font-bold text-gray-900 mb-2">{item.nama}</h3>
+                <p className="text-sm text-gray-600">{item.deskripsi}</p>
+              </motion.div>
+            ))}
+          </div>
+        </motion.section>
+
         {/* Misi */}
         <motion.section
           variants={stagger}
@@ -127,7 +251,7 @@ const ModelGuru = () => {
             <Target size={36} className="text-red-600" />
             Misi & Arah Pengembangan
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-10 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {misi.map((item, idx) => (
               <motion.div
@@ -156,7 +280,7 @@ const ModelGuru = () => {
             <BookOpen size={36} className="text-red-600" />
             Kompetensi yang Dibangun
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-10 rounded-full"></div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {kompetensi.map((item, idx) => (
               <motion.div
@@ -187,14 +311,14 @@ const ModelGuru = () => {
             <Heart size={36} className="text-red-600" />
             Karakter yang Ingin Ditanamkan
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-12 rounded-full"></div>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-red-500 via-rose-500 to-red-500 mx-auto mb-10 rounded-full"></div>
           <div className="flex flex-wrap justify-center gap-4">
             {karakter.map((item, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ delay: idx * 0.1 }}
+                transition={{ delay: idx * 0.08 }}
                 viewport={{ once: true }}
                 className="glass-card glass-card-hover rounded-full px-6 py-3 flex items-center gap-3 shadow-md"
               >
@@ -215,9 +339,14 @@ const ModelGuru = () => {
         >
           <Target size={36} className="text-red-400 mx-auto mb-4" />
           <p className="text-xl md:text-2xl italic font-light text-gray-800 leading-relaxed max-w-3xl mx-auto">
-          “Pendidikan harus membuat orang berpikir dan merasa.”
+            “Pendidikan harus membuat orang berpikir dan merasa.”
           </p>
-          <p className="mt-6 text-red-600 font-semibold">— KHD</p>
+          <p className="mt-6 text-red-600 font-semibold">— Ki Hajar Dewantara</p>
+          <div className="mt-6 pt-6 border-t border-gray-200/60 max-w-sm mx-auto">
+            <p className="text-sm text-gray-500 italic">
+              "Guru bukanlah satu-satunya sumber belajar, tetapi jembatan yang menghubungkan siswa dengan dunia pengetahuan."
+            </p>
+          </div>
         </motion.div>
       </div>
 
@@ -225,7 +354,7 @@ const ModelGuru = () => {
       <footer className="w-full bg-gray-900/90 backdrop-blur-md text-gray-300 py-8 text-center text-sm md:text-base mt-12">
         <div className="max-w-4xl mx-auto px-6">
           <p className="opacity-80">
-            © 2026 — E-Portfolio PPG Calon Guru - Khoyrur Roykhan | Universitas Lambung Mangkurat | PPL Terbimbing
+            © 2026 — E-Portfolio PPG Calon Guru - Khoynur Roykhan | Universitas Lambung Mangkurat | PPL Terbimbing
           </p>
           <p className="mt-1 text-xs opacity-60">Menjadi guru profesional, berawal dari praktik yang bermakna.</p>
         </div>
